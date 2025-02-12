@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS_JS_in_bootstrap/css/bootstrap.min.css">
+    <script src="../CSS_JS_in_bootstrap/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="../JS/jquery-3.6.1.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>ITCB News</title>
+</head>
+<body>
+    <?php
+        include "../Action/head.php";
+        include "../Action/side_bar.php";
+        include "../Action/main.php";
+    ?>
+    
+</body>
+<script type="module" src="../JS/index.js"></script>
+</html>
