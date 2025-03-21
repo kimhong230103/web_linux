@@ -1,3 +1,30 @@
+<?php
+    session_start();
+    // unset($_SESSION['login']);
+    include('../Action/connect/connect.php');
+    if(isset($_GET['logout'])){
+        unset($_SESSION['login']);
+        header('location: ../index.php');
+    }
+    if(!isset($_SESSION['login'])|| $_SESSION['login']==false){
+        header('location: ../index.php');
+    }else{
+        if(isset($_SESSION['email'])){
+            $email=$_SESSION['email'];
+            $ip=$_SERVER['REMOTE_ADDR'];
+            $sql = "SELECT * FROM user WHERE uemail='$email'";
+            $result=$con->query($sql);
+            $col=$result->fetch_array();
+            if($ip!=$col[5]){
+                header('location: ../index.php');
+            }
+            $uid=$col[0];
+            $utype=$col[4];
+        }else{
+            header('location: ../index.php');
+        }
+    }
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

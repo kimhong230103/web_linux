@@ -976,5 +976,9 @@ $(document).ready(function(){
     body.on('click','.popup_white',function(){
         body.find('.side-bar').removeClass('side-bar-left');
         body.find('.popup_white').remove();
+    });
+
+    $('.setting-bar').click(function(){
+        $('.list-of-setting').slideToggle(150);
     })
 })

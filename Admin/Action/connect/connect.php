@@ -2,7 +2,7 @@
     $server_name="localhost";
     $username="root";
     $password="";
-    $db_name="itcb_news1";
+    $db_name="project_linux";
     $con=new mysqli(
         $server_name,
         $username,
