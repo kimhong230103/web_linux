@@ -1,6 +1,9 @@
 <?php
     session_start();
     include('Action/connect/connect.php');
+    if(isset($_SESSION['login'])|| $_SESSION['login']==true){
+        header('location: PHP/index.php');
+    }
     if(isset($_GET['newpass'])){
         $newpass=$_GET['newpass'];
         $newpass= md5($newpass);
