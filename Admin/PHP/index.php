@@ -46,5 +46,8 @@
     ?>
     
 </body>
-<script type="module" src="../JS/index.js"></script>
+<!-- <script type="module" src="../JS/index.js"></script> -->
+ <?php
+ include "../JS/indexJs.php";
+ ?>
 </html>
